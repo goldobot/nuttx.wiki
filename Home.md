@@ -14,6 +14,8 @@ to build nuttx for **goldobot** project under a _Linux based system_
 
 `$ cd nuttx`
 
-`$ cd tools; ./configure.sh nucleo-f4x1re/f411-nsh ; cd ..`
+`$ cd tools; ./configure.sh nucleo-f4x1re/goldobot ; cd .. #for f411re based board or` 
+
+`$ cd tools; ./configure.sh nucleo-f303re/goldobot ; cd .. #for f303re ones` 
 
 `$ make`
